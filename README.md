@@ -11,6 +11,15 @@ CronCraft is a command-line application built using Java that parses cron expres
 - Displays expanded values in a structured table.
 - Includes automated unit tests using JUnit 5.
 
+## Assumptions and Limitations
+
+- Supports standard five-field cron expressions followed by a command.
+- Supports wildcards (*), lists (,), ranges (-), and step values (/).
+- Supports numeric values only.
+- Does not support special cron strings such as @yearly.
+- Does not support named months or weekdays.
+- Day of week accepts values from 0 to 7.
+
 ## Technologies Used
 
 - Java 17+
