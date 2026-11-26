@@ -48,7 +48,7 @@ CronCraft/
 Clone the repository and navigate into the project directory.
 
 ```bash
-git clone <your-github-repository-url>
+git clone <https://github.com/ramya-9535/CronCraft>
 cd CronCraft
 ```
 
